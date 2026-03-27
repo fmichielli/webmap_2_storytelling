@@ -1,0 +1,13 @@
+library(sf)
+library(dplyr)
+
+data <- read.csv("SBS_Certified_Business_List_20260326.csv", as.is = TRUE)
+
+data_clean <- data %>% 
+  filter(!is.na(Latitude))
+
+points <- st_as_sf(data_clean, coords = c("Longitude", "Latitude"), crs = 4326)
+
+st_write(points, dsn = "SBS_data.geojson", delete_dsn = TRUE)
+
+table(data_clean$Certification)
