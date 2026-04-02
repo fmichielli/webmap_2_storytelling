@@ -1,6 +1,6 @@
 var config = {
     style: 'mapbox://styles/fmichielli/cmn8bbyw3002j01s6c3p00dfi',
-    accessToken: 'pk.eyJ1IjoiZm1pY2hpZWxsaSIsImEiOiJjbW44NjgycXkwOGNmMm9xNXdvZWFpZW04In0.b3yZio4RED5oapOmpEPVzA',
+    accessToken: 'pk.eyJ1IjoiZm1pY2hpZWxsaSIsImEiOiJjbW43dTJybGowNDE0MnFvZG9hZzAwY3hmIn0.sOEjbwqIod1HWa1_om1XDA' , 
     showMarkers: false,
     markerColor: '#3FB1CE',
     theme: 'light',
